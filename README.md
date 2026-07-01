@@ -45,4 +45,5 @@ sqlite3 sql/gas_supply.db < sql/queries.sql
 
 ## Автор
 
-Сергей Попов — [github.com/ВАШ_НИК](https://github.com/) · [telegram](https://t.me/LyPary)
+Сергей Попов — [github.com/LyPary](https://github.com/) · [telegram](https://t.me/LyPary)
+
